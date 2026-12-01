@@ -26,6 +26,42 @@ export const projects = [
     files: ['Heat', 'Modules', 'Mocks']
   },
   {
+    id: 'earshot-data',
+    title: 'EarShot',
+    blurb: 'AI pipeline for EMS calls that turns speech into quote-grounded structured records and NEMSIS-valid exports.',
+    description: [
+      'AI pipeline for EMS calls that uses Whisper small.en and custom rules to turn speech into quote-grounded medications, doses, routes, and vitals.',
+      'Exports NEMSIS v3.5.1-valid records and includes iPad and button-input firmware components. Current tests use synthetic and noisy calls; real voices, on-device iPad, and Bluetooth are not yet tested.'
+    ],
+    tech: ['Swift', 'Whisper.cpp', 'SwiftUI', 'C', 'NEMSIS'],
+    github: 'https://github.com/shourya0523/earshot-data',
+    demo: null,
+    demoLabel: null,
+    period: 'November 2026',
+    featured: false,
+    accent: '#14B8A6',
+    highlights: [],
+    files: ['ASR', 'Records', 'Exports']
+  },
+  {
+    id: 'team-impact-portal',
+    title: 'Team Impact Portal',
+    blurb: 'Community platform for Team IMPACT with an Expo app for athletes, families, and coaches plus a recruiter and staff portal.',
+    description: [
+      'Community platform for Team IMPACT with an Expo app for athletes, families, and coaches plus a recruiter and staff portal.',
+      'Fastify and Postgres power community feeds, teams, profiles, events, and staff tools; shared Zod contracts connect the clients and API.'
+    ],
+    tech: ['Expo', 'React', 'Fastify', 'Drizzle', 'Postgres', 'Zod'],
+    github: 'https://github.com/shourya0523/Team-Impact-Portal',
+    demo: null,
+    demoLabel: null,
+    period: 'Active Development',
+    featured: true,
+    accent: '#22C55E',
+    highlights: [],
+    files: ['Athlete App', 'Portal', 'API']
+  },
+  {
     id: 'rubber-duck',
     title: 'Rubber Duck',
     blurb: "Portable agent skill for rubber-duck debugging: index a repo, talk to a duck in the browser, and stream an agent's replies live.",
@@ -109,12 +145,13 @@ export const projects = [
     title: 'Pharma Analog Uptake Workbench',
     blurb: 'Source-first workbench for pharmaceutical analog uptake: extract and validate product revenue and launch curves from public filings and labels, with mandatory citations on every source-derived field.',
     description: [
-      'Source-first workbench for pharmaceutical analog uptake: extract and validate product revenue and launch curves from public filings and labels, with mandatory citations on every source-derived field.'
+      'Source-first workbench for pharmaceutical analog uptake: extract and validate product revenue and launch curves from public filings and labels, with mandatory citations on every source-derived field.',
+      'Its companion Gold Verification App lets teams review gold-answer rows beside cached source documents, with keyboard review, flags, progress views, and Excel export.'
     ],
     tech: ['FastAPI', 'React', 'SQLAlchemy', 'OpenRouter'],
     github: 'https://github.com/shourya0523/pharma-analog-uptake-workbench',
-    demo: null,
-    demoLabel: null,
+    demo: 'https://gold-verification-app.vercel.app/',
+    demoLabel: 'Verification tool',
     period: 'August 2026 – Present',
     featured: false,
     accent: '#6366F1',
