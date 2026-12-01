@@ -26,6 +26,24 @@ export const projects = [
     files: ['Heat', 'Modules', 'Mocks']
   },
   {
+    id: 'earshot-data',
+    title: 'EarShot',
+    blurb: 'AI pipeline for EMS calls that turns speech into quote-grounded structured records and NEMSIS-valid exports.',
+    description: [
+      'AI pipeline for EMS calls that uses Whisper small.en and custom rules to turn speech into quote-grounded medications, doses, routes, and vitals.',
+      'Exports NEMSIS v3.5.1-valid records and includes iPad and button-input firmware components. Current tests use synthetic and noisy calls; real voices, on-device iPad, and Bluetooth are not yet tested.'
+    ],
+    tech: ['Swift', 'Whisper.cpp', 'SwiftUI', 'C', 'NEMSIS'],
+    github: 'https://github.com/shourya0523/earshot-data',
+    demo: null,
+    demoLabel: null,
+    period: 'November 2026',
+    featured: false,
+    accent: '#14B8A6',
+    highlights: [],
+    files: ['ASR', 'Records', 'Exports']
+  },
+  {
     id: 'team-impact-portal',
     title: 'Team Impact Portal',
     blurb: 'Community platform for Team IMPACT with an Expo app for athletes, families, and coaches plus a recruiter and staff portal.',

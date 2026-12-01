@@ -9,6 +9,13 @@ Description: AI-assisted IB interview prep with thousands of real-world question
 Website: https://concord.courses
 GitHub: https://github.com/shourya0523/concord
 
+EarShot
+-------
+Period: November 2026
+Tech: Swift, Whisper.cpp, SwiftUI, C, NEMSIS
+Description: AI pipeline for EMS calls that uses Whisper small.en and custom rules to turn speech into quote-grounded medications, doses, routes, and vitals. Exports NEMSIS v3.5.1-valid records and includes iPad and button-input firmware components. Current tests use synthetic and noisy calls; real voices, on-device iPad, and Bluetooth are not yet tested.
+GitHub: https://github.com/shourya0523/earshot-data
+
 Team Impact Portal
 ------------------
 Period: Active Development
